@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fratify - Transaksi</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        FRATIFY
+    </div>
+
+    <nav>
+        <a href="home-088.html">Beranda</a>
+        <a href="profile-088.html">Profile</a>
+        <a href="transaksi-088.html">Transaksi</a>
+        <a href="login-088.html">Login</a>
+    </nav>
+
+</header>
+
+<div class="container">
+
+    <h1>Transaksi Pembelian Lagu</h1>
+
+    <p class="subtitle">
+        Pilih lagu favorit Anda kemudian lakukan pembelian lagu digital.
+    </p>
+
+    <div class="transaction-wrapper">
+
+        <!-- Form Pembelian -->
+        <div class="transaction-form">
+
+            <h2>Form Pembelian</h2>
+
+            <form id="transactionForm">
+
+                <div class="form-group">
+
+                    <label for="namaBarang">Pilih Lagu</label>
+
+                    <select id="namaBarang" required>
+
+                        <option value="">-- Pilih Lagu --</option>
+
+                        <option value="Komang" data-harga="18000">
+                            Komang - Rp18.000
+                        </option>
+
+                        <option value="Sial" data-harga="15000">
+                            Sial - Rp15.000
+                        </option>
+
+                        <option value="Hati-Hati di Jalan" data-harga="20000">
+                            Hati-Hati di Jalan - Rp20.000
+                        </option>
+
+                        <option value="Titik Nadir" data-harga="17000">
+                            Titik Nadir - Rp17.000
+                        </option>
+
+                        <option value="Tak Segampang Itu" data-harga="22000">
+                            Tak Segampang Itu - Rp22.000
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="jumlahBarang">
+                        Jumlah Pembelian
+                    </label>
+
+                    <input
+                        type="number"
+                        id="jumlahBarang"
+                        min="1"
+                        placeholder="Masukkan jumlah pembelian"
+                        required>
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="btn-primary w-full">
+
+                    Tambah Transaksi
+
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- Informasi -->
+        <div class="transaction-info">
+
+            <img
+                src="asset/trx.jpg"
+                alt="Transaksi">
+
+            <h2>Katalog Lagu Digital</h2>
+
+            <p>
+                Pilih lagu yang ingin dibeli kemudian tentukan jumlahnya.
+                Total harga akan dihitung secara otomatis menggunakan
+                JavaScript dan ditampilkan pada tabel transaksi.
+            </p>
+
+        </div>
+
+    </div>
+
+    <h2 class="music-title">
+        Daftar Transaksi
+    </h2>
+
+    <div class="table-responsive">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>No</th>
+                    <th>Judul Lagu</th>
+                    <th>Jumlah</th>
+                    <th>Harga</th>
+                    <th>Total</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="transactionTableBody">
+
+                <tr>
+
+                    <td>1</td>
+                    <td>Komang</td>
+                    <td>1</td>
+                    <td>Rp18.000</td>
+                    <td>Rp18.000</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>2</td>
+                    <td>Sial</td>
+                    <td>2</td>
+                    <td>Rp15.000</td>
+                    <td>Rp30.000</td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<footer>
+
+    © 2026 Fratify | Pemrograman Web I
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
